@@ -11,7 +11,7 @@ class FlutterNumberCaptcha {
   static Future<bool> show(
     context, {
     String titleText = 'Enter correct number',
-    String placeholderText = 'Enter Number',
+    String placeholderText = 'Enter Captcha Number',
     String checkCaption = 'Check',
     String invalidText = 'Invalid Code',
     Color? accentColor,

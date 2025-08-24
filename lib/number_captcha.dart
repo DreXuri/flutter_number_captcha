@@ -15,7 +15,7 @@ class _NumberCaptchaState extends State<NumberCaptcha> {
   final double width = 180;
   final double height = 40;
   final int dotCount = 100;
-  final Color backgroundColor = Colors.white;
+  final Color backgroundColor = const Color.fromARGB(255, 186, 239, 213);
 
   Map getRandomData() {
     List list = widget.code.split("");
